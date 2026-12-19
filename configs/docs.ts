@@ -149,6 +149,138 @@ export const AllComponens = [
     type: 'pattern',
   },
   {
+    href: '/components/focus-frame-cursor',
+    id: 'focus-frame-cursor',
+    componentName: 'Focus Frame Cursor',
+    filePath: 'registry/components/cursor/studio/focus-frame-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.FocusFrameDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/action-tag-cursor',
+    id: 'action-tag-cursor',
+    componentName: 'Action Tag Cursor',
+    filePath: 'registry/components/cursor/studio/action-tag-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.ActionTagDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/reading-rail-cursor',
+    id: 'reading-rail-cursor',
+    componentName: 'Reading Rail Cursor',
+    filePath: 'registry/components/cursor/studio/reading-rail-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.ReadingRailDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/timecode-cursor',
+    id: 'timecode-cursor',
+    componentName: 'Timecode Cursor',
+    filePath: 'registry/components/cursor/studio/timecode-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.TimecodeDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/chart-probe-cursor',
+    id: 'chart-probe-cursor',
+    componentName: 'Chart Probe Cursor',
+    filePath: 'registry/components/cursor/studio/chart-probe-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.ChartProbeDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/pixel-ruler-cursor',
+    id: 'pixel-ruler-cursor',
+    componentName: 'Pixel Ruler Cursor',
+    filePath: 'registry/components/cursor/studio/pixel-ruler-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.PixelRulerDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/detail-loupe-cursor',
+    id: 'detail-loupe-cursor',
+    componentName: 'Detail Loupe Cursor',
+    filePath: 'registry/components/cursor/studio/detail-loupe-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.DetailLoupeDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/split-view-cursor',
+    id: 'split-view-cursor',
+    componentName: 'Split View Cursor',
+    filePath: 'registry/components/cursor/studio/split-view-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.SplitViewDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/drag-strip-cursor',
+    id: 'drag-strip-cursor',
+    componentName: 'Drag Strip Cursor',
+    filePath: 'registry/components/cursor/studio/drag-strip-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.DragStripDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/glass-prism-cursor',
+    id: 'glass-prism-cursor',
+    componentName: 'Glass Prism Cursor',
+    filePath: 'registry/components/cursor/studio/glass-prism-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.GlassPrismDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/orbit-dial-cursor',
+    id: 'orbit-dial-cursor',
+    componentName: 'Orbit Dial Cursor',
+    filePath: 'registry/components/cursor/studio/orbit-dial-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.OrbitDialDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
+    href: '/components/contact-sheet-cursor',
+    id: 'contact-sheet-cursor',
+    componentName: 'Contact Sheet Cursor',
+    filePath: 'registry/components/cursor/studio/contact-sheet-cursor.tsx',
+    componentSrc: React.lazy(() =>
+      import('@/registry/components/cursor/studio/examples').then(module => ({ default: module.ContactSheetDemo }))
+    ),
+    isAlert: 'New',
+    comMessage: 'Move over the preview',
+  },
+  {
     href: '/components/smooth-cursor-follower',
     id: 'smooth-cursor-follower',
     componentName: 'Smooth Cursor Follower',

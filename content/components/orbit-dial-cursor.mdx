@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Orbit Dial Cursor',
+  description: 'Tilt three nested metallic rings around a fixed pointer core as you explore a surface.',
+  tags: ['cursor', 'react', 'orbit', 'dial'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='orbit-dial-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `orbit-dial-cursor.tsx`. It only requires React.
+
+Wrap a map or interactive scene. Set `size` and `accent` to style the gyroscope. Reduced motion disables the tilt.
+
+```tsx
+import OrbitDialCursor from './orbit-dial-cursor';
+
+export default function Example() {
+  return (
+    <OrbitDialCursor accent="#fc542a">
+      <div style={{ height: 320, background: "#162331" }} />
+    </OrbitDialCursor>
+  );
+}
+```

@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Glass Prism Cursor',
+  description: 'Move a faceted translucent crystal over a hero or art print. Each triangular face catches a different tint.',
+  tags: ['cursor', 'react', 'glass', 'prism'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='glass-prism-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `glass-prism-cursor.tsx`. It only requires React.
+
+Wrap a hero and set `size` in pixels. The eight faces form a CSS octahedron. Reduced motion keeps its orientation fixed.
+
+```tsx
+import GlassPrismCursor from './glass-prism-cursor';
+
+export default function Example() {
+  return (
+    <GlassPrismCursor size={80}>
+      <section style={{ minHeight: 320 }}>Studio</section>
+    </GlassPrismCursor>
+  );
+}
+```

@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Reading Rail Cursor',
+  description: 'Keep your place in long articles with a translucent line guide and a small margin marker.',
+  tags: ['cursor', 'react', 'reading', 'rail'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='reading-rail-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `reading-rail-cursor.tsx`. It only requires React.
+
+Wrap the article and set `lineHeight` to the line spacing in pixels. The guide follows vertical movement and leaves text selectable.
+
+```tsx
+import ReadingRailCursor from './reading-rail-cursor';
+
+export default function Example() {
+  return (
+    <ReadingRailCursor lineHeight={30}>
+      <article style={{ lineHeight: "30px" }}>Your article here</article>
+    </ReadingRailCursor>
+  );
+}
+```

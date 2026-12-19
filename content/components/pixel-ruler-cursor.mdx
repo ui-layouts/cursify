@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Pixel Ruler Cursor',
+  description: 'Drag from one point to another to measure a region in CSS pixels.',
+  tags: ['cursor', 'react', 'pixel', 'ruler'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='pixel-ruler-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `pixel-ruler-cursor.tsx`. It only requires React.
+
+Wrap a non-interactive canvas or image. Press and drag with a mouse or pen to inspect width and height. Release to clear.
+
+```tsx
+import PixelRulerCursor from './pixel-ruler-cursor';
+
+export default function Example() {
+  return (
+    <PixelRulerCursor>
+      <img src="/layout.png" alt="Layout draft" width="100%" />
+    </PixelRulerCursor>
+  );
+}
+```

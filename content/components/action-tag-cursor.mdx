@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Action Tag Cursor',
+  description: 'Show a compact contextual label beside the pointer on project lists and navigation links.',
+  tags: ['cursor', 'react', 'action', 'tag'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='action-tag-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `action-tag-cursor.tsx`. It only requires React.
+
+Add `data-action="View project"` to each target inside the wrapper. Use short labels. Keep the actual link text accessible.
+
+```tsx
+import ActionTagCursor from './action-tag-cursor';
+
+export default function Example() {
+  return (
+    <ActionTagCursor>
+      <a href="/report" data-action="Read report">Annual review</a>
+    </ActionTagCursor>
+  );
+}
+```
