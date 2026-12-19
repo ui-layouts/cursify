@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Contact Sheet Cursor',
+  description: 'Fan out a small stack of project thumbnails next to the pointer as it moves across a portfolio.',
+  tags: ['cursor', 'react', 'contact', 'sheet'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='contact-sheet-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `contact-sheet-cursor.tsx`. It only requires React.
+
+Wrap a project list and pass an `images` record keyed by each row’s `data-project` attribute. Use up to three small images per row.
+
+```tsx
+import ContactSheetCursor from './contact-sheet-cursor';
+
+export default function Example() {
+  return (
+    <ContactSheetCursor images={{ coast: ["/sea.jpg", "/sand.jpg"] }}>
+      <div data-project="coast" style={{ padding: 80 }}>Coast</div>
+    </ContactSheetCursor>
+  );
+}
+```

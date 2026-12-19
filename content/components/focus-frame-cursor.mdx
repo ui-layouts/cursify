@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Focus Frame Cursor',
+  description: 'Frame interactive targets with four fine registration marks that fit the hovered element.',
+  tags: ['cursor', 'react', 'focus', 'frame'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='focus-frame-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `focus-frame-cursor.tsx`. It only requires React.
+
+Wrap a toolbar or list. Links, buttons and elements with `data-frame` are detected automatically. Set `color` for the corner strokes.
+
+```tsx
+import FocusFrameCursor from './focus-frame-cursor';
+
+export default function Example() {
+  return (
+    <FocusFrameCursor>
+      <a href="/work">Work</a>
+    </FocusFrameCursor>
+  );
+}
+```

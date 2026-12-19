@@ -1,0 +1,24 @@
+export const metadata = {
+  title: 'Detail Loupe Cursor',
+  description: 'Inspect fine details on a product image with a circular magnifier.',
+  tags: ['cursor', 'react', 'detail', 'loupe'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='detail-loupe-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `detail-loupe-cursor.tsx`. It only requires React.
+
+Set `src`, `alt`, `zoom` and the lens `size` in pixels. A higher-resolution source preserves fine detail.
+
+```tsx
+import DetailLoupeCursor from './detail-loupe-cursor';
+
+export default function Example() {
+  return (
+    <DetailLoupeCursor src="/print.jpg" alt="Fine art print" zoom={2.5} />
+  );
+}
+```

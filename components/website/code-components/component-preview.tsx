@@ -87,7 +87,7 @@ export default function ComponentPreview({
         )}
       </div>
 
-      <div className={`h-full overflow-auto pt-0 p-0`}>
+      <div className={cn('h-full overflow-auto pt-0 p-0', type === 'separate' && 'col-span-full')}>
         <div
           className='h-full mx-auto p-0 not-prose'
           style={{ width: responsive ? width : '100%' }}

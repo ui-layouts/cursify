@@ -1,0 +1,28 @@
+export const metadata = {
+  title: 'Drag Strip Cursor',
+  description: 'Pan a horizontal gallery with a floating two-way handle that contracts while dragging.',
+  tags: ['cursor', 'react', 'drag', 'strip'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='drag-strip-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `drag-strip-cursor.tsx`. It only requires React.
+
+Pass cards with fixed or minimum widths as children. The strip supports native touch scrolling and keyboard scrolling.
+
+```tsx
+import DragStripCursor from './drag-strip-cursor';
+
+export default function Example() {
+  return (
+    <DragStripCursor label="Prints">
+      {["day", "night", "dawn"].map(id => (
+        <img key={id} src={`/${id}.jpg`} alt={id} style={{ minWidth: "60%" }} />
+      ))}
+    </DragStripCursor>
+  );
+}
+```

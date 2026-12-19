@@ -1,0 +1,24 @@
+export const metadata = {
+  title: 'Split View Cursor',
+  description: 'Compare two aligned images with a divider that follows the pointer.',
+  tags: ['cursor', 'react', 'split', 'view'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='split-view-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `split-view-cursor.tsx`. It only requires React.
+
+Supply matching `before` and `after` image URLs and an `alt` description. Touch and keyboard users can move the divider with the range input.
+
+```tsx
+import SplitViewCursor from './split-view-cursor';
+
+export default function Example() {
+  return (
+    <SplitViewCursor before="/raw.jpg" after="/edit.jpg" alt="Photo color grading" />
+  );
+}
+```

@@ -1,0 +1,24 @@
+export const metadata = {
+  title: 'Chart Probe Cursor',
+  description: 'Snap a crosshair and value label to the nearest sample in a line chart.',
+  tags: ['cursor', 'react', 'chart', 'probe'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='chart-probe-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `chart-probe-cursor.tsx`. It only requires React.
+
+Pass evenly spaced `values` and an accessible `label`. Set `color` to match your dashboard. The chart includes a text summary of all samples.
+
+```tsx
+import ChartProbeCursor from './chart-probe-cursor';
+
+export default function Example() {
+  return (
+    <ChartProbeCursor label="Daily visits" values={[32, 18, 54, 41, 70]} />
+  );
+}
+```

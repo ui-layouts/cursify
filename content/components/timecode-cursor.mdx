@@ -1,0 +1,26 @@
+export const metadata = {
+  title: 'Timecode Cursor',
+  description: 'Preview the time beneath the pointer on a waveform or video timeline.',
+  tags: ['cursor', 'react', 'timecode', 'cursor'],
+  category: 'cursor',
+};
+
+<ComponentCodePreview name='timecode-cursor' type='separate' isNotCopy={false} />
+
+## Usage
+
+Copy the component into `timecode-cursor.tsx`. It only requires React.
+
+Wrap a full-width timeline and supply `duration` in seconds. This overlay leaves seeking to the underlying player.
+
+```tsx
+import TimecodeCursor from './timecode-cursor';
+
+export default function Example() {
+  return (
+    <TimecodeCursor duration={180}>
+      <div style={{ height: 80, background: "#eee" }} />
+    </TimecodeCursor>
+  );
+}
+```

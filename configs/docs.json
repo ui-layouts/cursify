@@ -4,6 +4,90 @@
       "name": "cursor",
       "componentArray": [
         {
+          "componentName": "focus-frame-cursor",
+          "iframeSrc": "live-components/focus-frame-cursor",
+          "filesrc": "components/cursor/studio/focus-frame-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "action-tag-cursor",
+          "iframeSrc": "live-components/action-tag-cursor",
+          "filesrc": "components/cursor/studio/action-tag-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "reading-rail-cursor",
+          "iframeSrc": "live-components/reading-rail-cursor",
+          "filesrc": "components/cursor/studio/reading-rail-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "timecode-cursor",
+          "iframeSrc": "live-components/timecode-cursor",
+          "filesrc": "components/cursor/studio/timecode-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "chart-probe-cursor",
+          "iframeSrc": "live-components/chart-probe-cursor",
+          "filesrc": "components/cursor/studio/chart-probe-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "pixel-ruler-cursor",
+          "iframeSrc": "live-components/pixel-ruler-cursor",
+          "filesrc": "components/cursor/studio/pixel-ruler-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "detail-loupe-cursor",
+          "iframeSrc": "live-components/detail-loupe-cursor",
+          "filesrc": "components/cursor/studio/detail-loupe-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "split-view-cursor",
+          "iframeSrc": "live-components/split-view-cursor",
+          "filesrc": "components/cursor/studio/split-view-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "drag-strip-cursor",
+          "iframeSrc": "live-components/drag-strip-cursor",
+          "filesrc": "components/cursor/studio/drag-strip-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "glass-prism-cursor",
+          "iframeSrc": "live-components/glass-prism-cursor",
+          "filesrc": "components/cursor/studio/glass-prism-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "orbit-dial-cursor",
+          "iframeSrc": "live-components/orbit-dial-cursor",
+          "filesrc": "components/cursor/studio/orbit-dial-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
+          "componentName": "contact-sheet-cursor",
+          "iframeSrc": "live-components/contact-sheet-cursor",
+          "filesrc": "components/cursor/studio/contact-sheet-cursor.tsx",
+          "parentlink": "cursor",
+          "parentName": "cursor"
+        },
+        {
           "componentName": "neural-glow",
           "iframeSrc": "live-components/neural-glow",
           "filesrc": "components/cursor/neural-glow/index.tsx",
